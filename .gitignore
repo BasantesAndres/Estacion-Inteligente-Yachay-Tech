@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/lecturas_arduino.csv
+data/lecturas_arduino.jsonl
+*.db-wal
+*.db-shm

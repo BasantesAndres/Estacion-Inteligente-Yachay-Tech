@@ -1,0 +1,25 @@
+﻿fecha_hora,temperatura_c,humedad_pct,uv_indice_referencia,gas_raw,modelo
+2026-11-26 00:00:00,14.21,90.43,0.0,216.74,regresion_lineal_horaria
+2026-11-26 01:00:00,13.07,93.55,0.0,216.72,regresion_lineal_horaria
+2026-11-26 02:00:00,12.19,95.25,0.0,219.39,regresion_lineal_horaria
+2026-11-26 03:00:00,11.6,95.8,0.0,225.71,regresion_lineal_horaria
+2026-11-26 04:00:00,11.32,95.72,0.0,236.29,regresion_lineal_horaria
+2026-11-26 05:00:00,11.29,95.53,0.0,249.83,regresion_lineal_horaria
+2026-11-26 06:00:00,11.49,95.48,1.05,262.65,regresion_lineal_horaria
+2026-11-26 07:00:00,11.89,95.37,2.59,269.8,regresion_lineal_horaria
+2026-11-26 08:00:00,12.5,94.7,4.67,267.48,regresion_lineal_horaria
+2026-11-26 09:00:00,13.35,92.92,6.93,255.41,regresion_lineal_horaria
+2026-11-26 10:00:00,14.43,89.74,8.85,237.67,regresion_lineal_horaria
+2026-11-26 11:00:00,15.68,85.3,9.93,221.42,regresion_lineal_horaria
+2026-11-26 12:00:00,17.01,80.17,9.87,213.82,regresion_lineal_horaria
+2026-11-26 13:00:00,18.28,75.09,8.7,218.73,regresion_lineal_horaria
+2026-11-26 14:00:00,19.38,70.76,6.73,234.82,regresion_lineal_horaria
+2026-11-26 15:00:00,20.2,67.61,4.49,256.04,regresion_lineal_horaria
+2026-11-26 16:00:00,20.67,65.81,2.47,274.38,regresion_lineal_horaria
+2026-11-26 17:00:00,20.8,65.31,1.0,283.35,regresion_lineal_horaria
+2026-11-26 18:00:00,20.58,66.07,0.17,280.57,regresion_lineal_horaria
+2026-11-26 19:00:00,20.03,68.07,0.0,268.27,regresion_lineal_horaria
+2026-11-26 20:00:00,19.19,71.29,0.0,251.58,regresion_lineal_horaria
+2026-11-26 21:00:00,18.1,75.61,0.0,235.86,regresion_lineal_horaria
+2026-11-26 22:00:00,16.83,80.6,0.0,224.42,regresion_lineal_horaria
+2026-11-26 23:00:00,15.47,85.65,0.0,217.9,regresion_lineal_horaria
