@@ -40,14 +40,6 @@ python3 -m venv .venv
 - **Panel privado:** autenticación, registro de actividades, filtros, consulta SQL de sólo lectura, `INNER JOIN`, exportaciones, modelos y hardware.
 - **Captura real Arduino:** LCD 1602 por I²C `0x3F`, DHT22 en D2, gas A0, UV A1, salida JSON cada 30 s y grabación CSV + JSONL + SQLite.
 
-## ⚠️ Procedencia de la información
-
-El CSV incluido **no contiene 18.280 mediciones hechas por nuestro Arduino**. El historial fue **reconstruido** para estudiar la zona con perfiles matemáticos anclados en datos meteorológicos regionales publicados. Los sensores actuales no miden presión, PM2.5 ni CO₂ ppm. Para evitar interpretaciones incorrectas, el proyecto etiqueta cada origen:
-
-- `referencia`: serie reconstruida para visualización, pruebas y aprendizaje.
-- `arduino`: datos obtenidos realmente del hardware, que comienza a registrar cuando conectes el montaje a Python.
-
-En particular, **`uv_raw` y `gas_raw` son señales analógicas ADC 0–1023, no UVI ni AQI certificados**. Revisa [FUENTES.md](FUENTES.md).
 
 ## 📁 Organización de carpetas
 
