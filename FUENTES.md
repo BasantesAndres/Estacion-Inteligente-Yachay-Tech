@@ -5,14 +5,6 @@
 - Fuente: https://www.geodatos.net/coordenadas/ecuador/urcuqui
 - Zona horaria: **America/Guayaquil (UTC−5)**.
 
-## Contexto meteorológico 19–25 noviembre de 2026
-- Consulta de calendario de máximas y mínimas de temperatura diarias publicado por AccuWeather:
-  https://www.accuweather.com/es/ec/urcuqui/123097/november-weather/123097
-- Las temperaturas máximas y mínimas se usaron como **anclas regionales orientativas**. Un calendario público no es una estación instrumentada del campus ni proporciona una muestra cada 30 segundos. Algunos valores publicados pueden ser pronósticos o estimaciones de proveedor, no observaciones verificadas.
-- La reconstrucción incorpora una curva diurna suavizada, variabilidad autocorrelacionada, aproximación de amanecer (05:55) y atardecer (18:02), humedad y presión referenciales. Los canales de gas y UV analógicos son **perfiles de prueba modelados**.
-- Climatología general de Imbabura, alternativa para contrastar rangos: https://es.climate-data.org/america-del-sur/ecuador/provincia-de-imbabura/ibarra-2964/
-- Archivo de modelos históricos horarios: https://open-meteo.com/en/docs/historical-weather-api
-- Open-Meteo tiene un **retraso de disponibilidad** de varios días para algunas series de reanálisis. El script `actualizar_referencia_openmeteo.py` puede sustituir temperaturas/humedad/presión de referencia por la serie horaria de ese proveedor (luego interpolada a 30 s). Esto tampoco equivale a mediciones físicas cada 30 segundos.
 
 ## Variables y procedencias
 - `temperatura_c`, `humedad_pct`: desde AM2302 cuando `origen=arduino`; modelos meteorológicos cuando `origen=referencia`.
